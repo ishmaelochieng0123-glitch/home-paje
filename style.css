@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url("Lone Tree Under a Starry Sky.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.logo{
+    display: flex;
+    justify-content: left;
+    float: left;
+    color: #fff;
+   text-shadow: 2px 2px 4px rgba(0, 255, 255, 0.6);
+}
+nav{
+    display: flex;
+    justify-content: right;
+}
+nav ul{
+    display: flex;
+    justify-content: right;
+}
+nav ul li{
+    list-style: none;
+    justify-content: right;
+    display: flex;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.5s ease;
+}
+nav ul li a:hover{
+    color: #ffa500;
+    font-size: 30px;
+}
